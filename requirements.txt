@@ -1,0 +1,8 @@
+mediapipe==0.10.14
+opencv-python
+scikit-learn
+tensorflow
+pyttsx3==2.90
+pandas
+numpy
+joblib
